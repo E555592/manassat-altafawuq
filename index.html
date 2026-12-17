@@ -37,10 +37,6 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <a id="demoBar" hidden target="_blank" rel="noopener noreferrer"
-     style="text-align:center;padding:10px 16px;background:#0B1526;color:#3EE089;font-weight:800;">
-    نسخة تجريبية ببيانات للعرض فقط. عايز موقع زي ده؟ كلمني واتساب
-  </a>
   <!-- شريط إعلاني متحرك فوق الهيدر -->
   <div class="topbar" aria-hidden="true">
     <div class="topbar__track">
@@ -212,7 +208,6 @@
     <section class="stats-wrapper" aria-label="إحصائيات الأكاديمية">
       <div class="container">
         <div class="stats-grid reveal" id="statsGrid"></div>
-        <p class="demo-data-note" hidden>الأرقام والإحصائيات المعروضة بيانات توضيحية لعرض القالب فقط.</p>
       </div>
     </section>
 
@@ -255,10 +250,6 @@
           </div>
 
           <div class="teachers-grid" id="teachersGrid"></div>
-          <p class="demo-data-note" hidden>
-            <i data-lucide="info" width="14" height="14"></i>
-            <span>نموذج تجريبي: أسماء المدرسين وصورهم وبياناتهم للعرض فقط</span>
-          </p>
         </div>
       </div>
     </section>
@@ -300,7 +291,6 @@
         </div>
 
         <div class="testimonials-grid" id="testimonialsGrid"></div>
-        <p class="demo-data-note" hidden>الآراء والأسماء المعروضة بيانات توضيحية لعرض القالب فقط.</p>
       </div>
     </section>
 
@@ -1165,13 +1155,6 @@
       // التشغيل عند اكتمال تحميل DOM
       // -----------------------------------------------------------------------
       document.addEventListener("DOMContentLoaded", () => {
-        if (devNumber) {
-          const bar = document.getElementById("demoBar");
-          bar.href = `https://wa.me/${devNumber}?text=${encodeURIComponent("عايز موقع زي قالب منصة البكالوريا")}`;
-          bar.hidden = false;
-          bar.style.display = "block";
-          document.querySelectorAll(".demo-data-note").forEach((n) => { n.hidden = false; });
-        }
         applyThemeColors();
         populateAcademyData();
         renderStats();
