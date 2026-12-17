@@ -260,13 +260,13 @@ ul {
   display: none;
 }
 
-.nav-links as {
+.nav-links {
   display: none;
   align-items: center;
   gap: 1.6rem;
 }
 
-.nav-links as a {
+.nav-links a {
   font-size: 0.95rem;
   font-weight: 600;
   color: var(--color-text);
@@ -275,7 +275,7 @@ ul {
   transition: color var(--transition);
 }
 
-.nav-links as a::after {
+.nav-links a::after {
   content: "";
   position: absolute;
   bottom: -2px;
@@ -287,11 +287,11 @@ ul {
   transition: width var(--transition);
 }
 
-.nav-links as a:hover {
+.nav-links a:hover {
   color: var(--color-primary);
 }
 
-.nav-links as a:hover::after {
+.nav-links a:hover::after {
   width: 100%;
 }
 
@@ -1125,7 +1125,7 @@ ul {
     padding-block: 5.5rem;
   }
 
-  .nav-links as {
+  .nav-links {
     display: flex;
   }
 
@@ -1208,10 +1208,10 @@ section[id] {
 }
 
 /* تمييز رابط القسم الحالي */
-.nav-links as a.is-active {
+.nav-links a.is-active {
   color: var(--color-primary);
 }
-.nav-links as a.is-active::after {
+.nav-links a.is-active::after {
   transform: scaleX(1);
 }
 
@@ -1454,9 +1454,9 @@ button:focus-visible {
   border-radius: 14px;
 }
 .brand__name { color: var(--color-secondary); font-weight: 800; }
-.nav-links as a { font-weight: 700; }
-.nav-links as a:hover, .nav-links as a.is-active { color: var(--color-primary); }
-.nav-links as a::after { background-color: var(--color-accent); height: 3px; border-radius: 99px; }
+.nav-links a { font-weight: 700; }
+.nav-links a:hover, .nav-links a.is-active { color: var(--color-primary); }
+.nav-links a::after { background-color: var(--color-accent); height: 3px; border-radius: 99px; }
 .navbar__call { border-radius: 999px; }
 .navbar__call:hover { background-color: var(--color-accent); color: var(--color-secondary); border-color: var(--color-secondary); }
 
