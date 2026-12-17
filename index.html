@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="pageTitle">منصة التفوق للبكالوريا | شرح ومتابعة لطلاب البكالوريا</title>
+  <meta name="description" id="pageDescription" content="منصة تعليمية لطلاب البكالوريا بجميع مساراتها: شرح مبسط، بنك أسئلة، امتحانات دورية، وحجز سريع عبر واتساب." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://academy-landing-template.vercel.app/" />
+  <meta property="og:title" content="موقع لمنصتك أو شغلك كمدرس بكالوريا، جاهز للحجز عبر واتساب" />
+  <meta property="og:description" content="شاهد النسخة التجريبية واطلب موقعاً مثله." />
+  <meta property="og:image" content="https://academy-landing-template.vercel.app/images/hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://academy-landing-template.vercel.app/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232563EB'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3E%D9%85%3C/text%3E%3C/svg%3E" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "منصة التفوق للبكالوريا",
+    "description": "منصة تعليمية متخصصة في طلاب البكالوريا بجميع مساراتها: شرح مبسط، بنك أسئلة، امتحانات دورية ومتابعة مستمرة.",
+    "url": "https://academy-landing-template.vercel.app/",
+    "telephone": "+201067321531",
+    "address": { "@type": "PostalAddress", "addressLocality": "القاهرة", "addressCountry": "EG" }
+  }
+  </script>
+
+  <!-- خطا Cairo وRubik من Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Rubik:wght@500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- ملف التنسيقات -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a id="demoBar" hidden target="_blank" rel="noopener noreferrer"
+     style="text-align:center;padding:10px 16px;background:#0B1526;color:#3EE089;font-weight:800;">
+    نسخة تجريبية ببيانات للعرض فقط. عايز موقع زي ده؟ كلمني واتساب
+  </a>
+  <!-- =======================================================================
+       الشريط العلوي الثابت (Sticky Navbar)
+       ======================================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="brand" aria-label="العودة إلى الرئيسية">
+        <span class="brand__mark" id="navLogoMark">
+          <i data-lucide="graduation-cap" width="22" height="22"></i>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name" id="navAcademyName"></span>
+          <span class="brand__tagline" id="navAcademyTagline"></span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#hero">الرئيسية</a>
+        <a href="#courses">المواد</a>
+        <a href="#features">مميزاتنا</a>
+        <a href="#testimonials">آراء الطلاب</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+        <a href="#contact">تواصل معنا</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="tel:+201067321531" class="navbar__call" id="navCallBtn" aria-label="اتصل بنا">
+          <i data-lucide="phone" width="16" height="16"></i>
+          <span dir="ltr" id="navCallNumber">0106 732 1531</span>
+        </a>
+        <a
+          href="#"
+          class="btn btn--primary btn--sm navbar__cta"
+          id="navWhatsappBtn"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i data-lucide="calendar-check" width="16" height="16"></i>
+          <span>احجز مكانك الآن</span>
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <i data-lucide="menu" width="22" height="22"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <ul class="mobile-menu__links">
+        <li><a href="#hero">الرئيسية</a></li>
+        <li><a href="#courses">المواد الدراسية</a></li>
+        <li><a href="#features">مميزاتنا</a></li>
+        <li><a href="#testimonials">آراء الطلاب</a></li>
+        <li><a href="#faq">الأسئلة الشائعة</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+      <a
+        href="#"
+        class="btn btn--primary"
+        id="mobileWhatsappBtn"
+        style="width: 100%;"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <i data-lucide="calendar-check" width="18" height="18"></i>
+        <span>احجز مكانك الآن</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         1. قسم البداية (Hero Section)
+         ===================================================================== -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content reveal">
+            <div class="hero__badge">
+              <span class="hero__badge-dot" aria-hidden="true"></span>
+              <span id="heroBadge"></span>
+            </div>
+            <h1 class="hero__title" id="heroTitle"></h1>
+            <p class="hero__subtitle" id="heroSubtitle"></p>
+            <div class="hero__actions">
+              <a
+                href="#"
+                class="btn btn--accent"
+                id="heroWhatsappBtn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.031 2C6.512 2 2.022 6.49 2.022 12.009c0 1.763.46 3.485 1.335 5.004L2 22l5.106-1.339a9.97 9.97 0 0 0 4.925 1.298h.004c5.518 0 10.008-4.49 10.009-10.009C22.044 6.49 17.55 2 12.031 2zm5.826 14.212c-.245.69-1.434 1.32-1.99 1.4-.52.075-1.196.107-1.928-.126-.444-.14-1.015-.33-1.744-.644-3.068-1.324-5.072-4.422-5.225-4.626-.153-.204-1.248-1.66-1.248-3.167 0-1.506.79-2.247 1.07-2.553.28-.306.612-.383.816-.383.204 0 .408.002.587.011.188.009.44-.071.688.526.255.612.867 2.117.943 2.27.077.153.128.332.026.536-.102.204-.153.332-.306.51-.153.179-.322.399-.459.536-.153.153-.313.319-.134.626.178.306.794 1.31 1.705 2.122 1.171 1.044 2.159 1.368 2.465 1.521.306.153.485.128.663-.077.179-.204.765-.893.969-1.199.204-.306.408-.255.689-.153.28.102 1.785.842 2.091.995.306.153.51.23.587.357.077.128.077.74-.168 1.43z"/>
+                </svg>
+                <span>احجز مكانك الآن</span>
+              </a>
+              <a href="#courses" class="btn btn--outline-light">
+                <i data-lucide="compass" width="19" height="19"></i>
+                <span>استكشف المواد</span>
+              </a>
+            </div>
+            <div class="hero__chips" aria-hidden="true">
+              <span>#بكالوريا</span>
+              <span>#مسار_الطب_وعلوم_الحياة</span>
+              <span>#مسار_الهندسة_وعلوم_الحاسب</span>
+              <span>#شرح_مبسط</span>
+              <span>#متابعة_مستمرة</span>
+            </div>
+          </div>
+
+          <!-- البطاقة البصرية / المساحة التعريفية -->
+          <div class="hero-visual reveal" id="heroVisualCard"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- شريط متحرك: المواد والمسارات -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group"><span class="marquee__item">الفيزياء</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">الكيمياء</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">الأحياء</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">الرياضيات</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">اللغة العربية</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">اللغة الإنجليزية</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">مسار الطب وعلوم الحياة</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">مسار الهندسة وعلوم الحاسب</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">مسار الأعمال</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">مسار الآداب والفنون</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">شرح مبسط</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">بنك أسئلة</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">امتحانات دورية</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">متابعة مستمرة</span><span class="marquee__star" aria-hidden="true">✦</span></div>
+        <div class="marquee__group"><span class="marquee__item">الفيزياء</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">الكيمياء</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">الأحياء</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">الرياضيات</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">اللغة العربية</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">اللغة الإنجليزية</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">مسار الطب وعلوم الحياة</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">مسار الهندسة وعلوم الحاسب</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">مسار الأعمال</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">مسار الآداب والفنون</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">شرح مبسط</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">بنك أسئلة</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">امتحانات دورية</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">متابعة مستمرة</span><span class="marquee__star" aria-hidden="true">✦</span></div>
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         2. شريط الإحصائيات السريعة (Stats Bar)
+         ===================================================================== -->
+    <section class="stats-wrapper" aria-label="إحصائيات الأكاديمية">
+      <div class="container">
+        <div class="stats-grid reveal" id="statsGrid"></div>
+        <p class="demo-data-note" hidden>الأرقام والإحصائيات المعروضة بيانات توضيحية لعرض القالب فقط.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. قسم الدورات التدريبية المتاحة (Courses Grid)
+         ===================================================================== -->
+    <section class="section" id="courses">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">
+            <i data-lucide="book-open" width="15" height="15"></i>
+            <span>مواد البكالوريا</span>
+          </span>
+          <h2 class="section-title">اختر مادتك وابدأ المذاكرة الصح</h2>
+          <p class="section-subtitle">
+            مواد جميع مسارات البكالوريا بشرح مبسط وتدريب مكثف على الأسئلة، من التأسيس حتى مراجعة ليلة الامتحان.
+          </p>
+        </div>
+
+        <div class="courses-grid" id="coursesGrid"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. قسم مميزات الدراسة والتدريب معنا (4 كروت)
+         ===================================================================== -->
+    <section class="section section--surface" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">
+            <i data-lucide="sparkles" width="15" height="15"></i>
+            <span>لماذا تذاكر معنا؟</span>
+          </span>
+          <h2 class="section-title">منظومة متكاملة توصلك للتفوق</h2>
+          <p class="section-subtitle">
+            شرح مبسط، تدريب مستمر على نظام الامتحان، ومتابعة لمستواك أولاً بأول مع تقارير دورية لولي الأمر.
+          </p>
+        </div>
+
+        <div class="features-grid" id="featuresGrid"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. قسم آراء المتدربين وقصص النجاح (Testimonials)
+         ===================================================================== -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">
+            <i data-lucide="message-circle" width="15" height="15"></i>
+            <span>قصص نجاح خريجينا</span>
+          </span>
+          <h2 class="section-title">ماذا يقول طلابنا عن تجربتهم؟</h2>
+          <p class="section-subtitle">
+            طلاب من جميع مسارات البكالوريا يشاركون تجربتهم مع الشرح والمتابعة وبنك الأسئلة.
+          </p>
+        </div>
+
+        <div class="testimonials-grid" id="testimonialsGrid"></div>
+        <p class="demo-data-note" hidden>الآراء والأسماء المعروضة بيانات توضيحية لعرض القالب فقط.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. قسم الأسئلة الشائعة التفاعلي (FAQ Accordion)
+         ===================================================================== -->
+    <section class="section section--surface" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">
+            <i data-lucide="help-circle" width="15" height="15"></i>
+            <span>الاستفسارات المتكررة</span>
+          </span>
+          <h2 class="section-title">الأسئلة الشائعة حول الحجز والمذاكرة</h2>
+          <p class="section-subtitle">
+            إجابات واضحة لأكثر الأسئلة شيوعاً حول نظام الشرح، الحضور، المتابعة، وطرق الدفع.
+          </p>
+        </div>
+
+        <div class="faq-list reveal" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7. قسم التواصل والخريطة (Contact & Map)
+         ===================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">
+            <i data-lucide="map-pin" width="15" height="15"></i>
+            <span>الموقع وقنوات التواصل</span>
+          </span>
+          <h2 class="section-title">احجز مكانك أو اسأل عن أي تفاصيل</h2>
+          <p class="section-subtitle">
+            كلمنا تليفون أو واتساب، أو املأ نموذج الحجز السريع وسنرد عليك في أقرب وقت.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <div class="contact-item">
+              <span class="contact-item__icon">
+                <i data-lucide="phone-call" width="20" height="20"></i>
+              </span>
+              <div>
+                <div class="contact-item__label">رقم الهاتف</div>
+                <a href="#" id="contactPhoneLink" class="contact-item__value contact-item__value--ltr"></a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-item__icon">
+                <i data-lucide="mail" width="20" height="20"></i>
+              </span>
+              <div>
+                <div class="contact-item__label">البريد الإلكتروني</div>
+                <a href="#" id="contactEmailLink" class="contact-item__value"></a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-item__icon">
+                <i data-lucide="map-pin" width="20" height="20"></i>
+              </span>
+              <div>
+                <div class="contact-item__label">العنوان</div>
+                <div id="contactAddress" class="contact-item__value"></div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-item__icon">
+                <i data-lucide="clock" width="20" height="20"></i>
+              </span>
+              <div>
+                <div class="contact-item__label">مواعيد العمل</div>
+                <div id="contactHours" class="contact-item__value"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-card reveal" id="mapContainer"></div>
+        </div>
+
+        <form class="booking-form reveal" id="bookingForm" novalidate>
+          <h3 class="booking-form__title">
+            <i data-lucide="calendar-check" width="20" height="20"></i>
+            <span>نموذج الحجز السريع</span>
+          </h3>
+          <div class="booking-form__grid">
+            <label class="booking-form__field">
+              <span>اسم الطالب</span>
+              <input type="text" id="bookingName" placeholder="اكتب اسمك" autocomplete="name" />
+            </label>
+            <label class="booking-form__field">
+              <span>الصف والمسار</span>
+              <select id="bookingTrack">
+                <option value="">اختر الصف والمسار</option>
+                <option>الصف الأول – تأسيسي</option>
+                <option>الصف الثاني – الطب وعلوم الحياة</option>
+                <option>الصف الثاني – الهندسة وعلوم الحاسب</option>
+                <option>الصف الثاني – الأعمال</option>
+                <option>الصف الثاني – الآداب والفنون</option>
+                <option>الصف الثالث – الطب وعلوم الحياة</option>
+                <option>الصف الثالث – الهندسة وعلوم الحاسب</option>
+                <option>الصف الثالث – الأعمال</option>
+                <option>الصف الثالث – الآداب والفنون</option>
+              </select>
+            </label>
+            <label class="booking-form__field">
+              <span>المادة</span>
+              <select id="bookingSubject">
+                <option value="">اختر المادة</option>
+              </select>
+            </label>
+            <button type="submit" class="btn btn--accent booking-form__submit">
+              <span>إرسال الحجز واتساب</span>
+            </button>
+          </div>
+          <p class="booking-form__hint">عند الضغط على إرسال سيتم فتح واتساب برسالة جاهزة ببياناتك، فقط اضغط إرسال هناك.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- شريط نعناعي متحرك قبل الفوتر -->
+  <div class="marquee marquee--mint" aria-hidden="true">
+    <div class="marquee__track marquee__track--reverse">
+      <div class="marquee__group"><span class="marquee__item">احجز مكانك الآن</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">شرح مبسط خطوة بخطوة</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">تدريب على نظام الامتحان</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">تقارير دورية لولي الأمر</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">حصص مسجلة طوال الترم</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">إمكانية التقسيط</span><span class="marquee__star" aria-hidden="true">✦</span></div>
+      <div class="marquee__group"><span class="marquee__item">احجز مكانك الآن</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">شرح مبسط خطوة بخطوة</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">تدريب على نظام الامتحان</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">تقارير دورية لولي الأمر</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">حصص مسجلة طوال الترم</span><span class="marquee__star" aria-hidden="true">✦</span><span class="marquee__item">إمكانية التقسيط</span><span class="marquee__star" aria-hidden="true">✦</span></div>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       التذييل الاحترافي (Footer)
+       ======================================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer__brand-name">
+            <span id="footerLogoMark">
+              <i data-lucide="graduation-cap" width="22" height="22" style="color: var(--color-accent);"></i>
+            </span>
+            <span id="footerAcademyName"></span>
+          </div>
+          <p class="footer__desc" id="footerDescription"></p>
+        </div>
+
+        <div>
+          <h3 class="footer__title">روابط سريعة</h3>
+          <ul class="footer__links">
+            <li><a href="#hero">الرئيسية</a></li>
+            <li><a href="#courses">المواد الدراسية</a></li>
+            <li><a href="#features">مميزات التدريب</a></li>
+            <li><a href="#testimonials">آراء الطلاب</a></li>
+            <li><a href="#faq">الأسئلة الشائعة</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer__title">بيانات الأكاديمية</h3>
+          <ul class="footer__contact-list">
+            <li>
+              <i data-lucide="phone" width="16" height="16"></i>
+              <a href="#" id="footerPhoneLink" dir="ltr"></a>
+            </li>
+            <li>
+              <i data-lucide="clock" width="16" height="16"></i>
+              <span id="footerHours"></span>
+            </li>
+            <li>
+              <i data-lucide="map-pin" width="16" height="16"></i>
+              <span id="footerAddress"></span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span id="footerCopyright"></span>
+        <span>نموذج تجريبي: الأسماء والأرقام والآراء للعرض فقط</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =======================================================================
+       زر الواتساب العائم (Floating WhatsApp Button)
+       ======================================================================= -->
+  <a
+    href="#"
+    class="floating-wa"
+    id="floatingWhatsappBtn"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="تواصل معنا عبر واتساب"
+  >
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2C6.512 2 2.022 6.49 2.022 12.009c0 1.763.46 3.485 1.335 5.004L2 22l5.106-1.339a9.97 9.97 0 0 0 4.925 1.298h.004c5.518 0 10.008-4.49 10.009-10.009C22.044 6.49 17.55 2 12.031 2zm5.826 14.212c-.245.69-1.434 1.32-1.99 1.4-.52.075-1.196.107-1.928-.126-.444-.14-1.015-.33-1.744-.644-3.068-1.324-5.072-4.422-5.225-4.626-.153-.204-1.248-1.66-1.248-3.167 0-1.506.79-2.247 1.07-2.553.28-.306.612-.383.816-.383.204 0 .408.002.587.011.188.009.44-.071.688.526.255.612.867 2.117.943 2.27.077.153.128.332.026.536-.102.204-.153.332-.306.51-.153.179-.322.399-.459.536-.153.153-.313.319-.134.626.178.306.794 1.31 1.705 2.122 1.171 1.044 2.159 1.368 2.465 1.521.306.153.485.128.663-.077.179-.204.765-.893.969-1.199.204-.306.408-.255.689-.153.28.102 1.785.842 2.091.995.306.153.51.23.587.357.077.128.077.74-.168 1.43z"/>
+    </svg>
+    <span class="floating-wa__text">استشارة سريعة</span>
+  </a>
+
+  <!-- مكتبة أيقونات Lucide عبر CDN -->
+  <script src="lucide.min.js"></script>
+
+  <!-- ملف الإعدادات المركزي -->
+  <!-- شريط سفلي ثابت للموبايل: اتصال + واتساب -->
+  <div class="mobile-action-bar" role="navigation" aria-label="إجراءات سريعة">
+    <a href="tel:+201067321531" class="mobile-action-bar__call" id="mobileCallBtn">
+      <i data-lucide="phone" width="19" height="19"></i>
+      <span>اتصل بينا</span>
+      <span dir="ltr" class="mobile-action-bar__number" id="mobileCallNumber">0106 732 1531</span>
+    </a>
+    <a href="#" class="mobile-action-bar__whatsapp" id="mobileBarWhatsappBtn" target="_blank" rel="noopener noreferrer">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.512 2 2.022 6.49 2.022 12.009c0 1.763.46 3.485 1.335 5.004L2 22l5.106-1.339a9.97 9.97 0 0 0 4.925 1.298h.004c5.518 0 10.008-4.49 10.009-10.009C22.044 6.49 17.55 2 12.031 2zm5.826 14.212c-.245.69-1.434 1.32-1.99 1.4-.52.075-1.196.107-1.928-.126-.444-.14-1.015-.33-1.744-.644-3.068-1.324-5.072-4.422-5.225-4.626-.153-.204-1.248-1.66-1.248-3.167 0-1.506.79-2.247 1.07-2.553.28-.306.612-.383.816-.383.204 0 .408.002.587.011.188.009.44-.071.688.526.255.612.867 2.117.943 2.27.077.153.128.332.026.536-.102.204-.153.332-.306.51-.153.179-.322.399-.459.536-.153.153-.313.319-.134.626.178.306.794 1.31 1.705 2.122 1.171 1.044 2.159 1.368 2.465 1.521.306.153.485.128.663-.077.179-.204.765-.893.969-1.199.204-.306.408-.255.689-.153.28.102 1.785.842 2.091.995.306.153.51.23.587.357.077.128.077.74-.168 1.43z"/></svg>
+      <span>احجز واتساب</span>
+    </a>
+  </div>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="العودة للأعلى" hidden>
+    <i data-lucide="arrow-up" width="20" height="20"></i>
+  </button>
+
+  <script src="config.js"></script>
+
+  <!-- محرك التشغيل وحقن البيانات والتفاعلات -->
+  <script>
+    (function () {
+      "use strict";
+
+      if (typeof CLIENT_CONFIG === "undefined") {
+        console.error("CLIENT_CONFIG is not defined. Please check config.js.");
+        return;
+      }
+
+      const config = CLIENT_CONFIG;
+
+      const devNumber = String(config.demo?.developerWhatsapp || "").replace(/[^\d]/g, "");
+
+      // -----------------------------------------------------------------------
+      // دوال مساعدة (Helpers)
+      // -----------------------------------------------------------------------
+      function escapeHtml(value) {
+        return String(value ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function hexToRgbString(hex) {
+        if (!hex || typeof hex !== "string") return null;
+        let clean = hex.trim().replace(/^#/, "");
+        if (clean.length === 3) {
+          clean = clean.split("").map((ch) => ch + ch).join("");
+        }
+        if (!/^[0-9a-fA-F]{6}$/.test(clean)) return null;
+        const intVal = parseInt(clean, 16);
+        const r = (intVal >> 16) & 255;
+        const g = (intVal >> 8) & 255;
+        const b = intVal & 255;
+        return `${r}, ${g}, ${b}`;
+      }
+
+      function buildWhatsappUrl(messageText) {
+        const cleanNumber = String(devNumber || config.contact?.whatsappNumber || "").replace(/[^\d]/g, "");
+        const encoded = encodeURIComponent(messageText || config.contact?.whatsappDefaultMessage || "");
+        return `https://wa.me/${cleanNumber}?text=${encoded}`;
+      }
+
+      function createMediaFallbackSvg(labelText) {
+        const svg = `
+          <svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+            <defs>
+              <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0F172A"/>
+                <stop offset="100%" stop-color="#2563EB"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="500" fill="url(#bg)"/>
+            <circle cx="680" cy="90" r="140" fill="rgba(245,158,11,0.16)"/>
+            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle"
+              fill="rgba(255,255,255,0.85)" font-family="sans-serif" font-size="24">
+              ${escapeHtml(labelText)}
+            </text>
+          </svg>
+        `;
+        return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
+      }
+
+      function attachImageFallback(imgEl, fallbackTitle) {
+        if (!imgEl) return;
+        imgEl.addEventListener("error", function handleError() {
+          imgEl.removeEventListener("error", handleError);
+          imgEl.src = createMediaFallbackSvg(fallbackTitle);
+        });
+      }
+
+      function refreshIcons() {
+        if (window.lucide && typeof window.lucide.createIcons === "function") {
+          window.lucide.createIcons();
+        }
+      }
+
+      // -----------------------------------------------------------------------
+      // 1. حقن نظام الألوان تلقائياً في CSS Variables
+      // -----------------------------------------------------------------------
+      function applyThemeColors() {
+        const colors = config.colors || {};
+        const root = document.documentElement;
+
+        const mappings = [
+          { key: "primaryColor", cssVar: "--color-primary", rgbVar: "--color-primary-rgb" },
+          { key: "secondaryColor", cssVar: "--color-secondary", rgbVar: "--color-secondary-rgb" },
+          { key: "accentColor", cssVar: "--color-accent", rgbVar: "--color-accent-rgb" },
+          { key: "backgroundColor", cssVar: "--color-bg", rgbVar: null }
+        ];
+
+        mappings.forEach(({ key, cssVar, rgbVar }) => {
+          const val = colors[key];
+          if (val) {
+            root.style.setProperty(cssVar, val);
+            if (rgbVar) {
+              const rgb = hexToRgbString(val);
+              if (rgb) root.style.setProperty(rgbVar, rgb);
+            }
+          }
+        });
+      }
+
+      // -----------------------------------------------------------------------
+      // 2. حقن بيانات الأكاديمية وقسم البداية والتواصل
+      // -----------------------------------------------------------------------
+      function populateAcademyData() {
+        const { academy = {}, contact = {} } = config;
+        const logoIcon = escapeHtml(academy.logoIcon || "graduation-cap");
+
+        document.title = `${academy.name || "الأكاديمية"} | ${academy.tagline || ""}`;
+        const metaDesc = document.getElementById("pageDescription");
+        if (metaDesc) metaDesc.setAttribute("content", academy.description || "");
+
+        const navLogoMark = document.getElementById("navLogoMark");
+        if (navLogoMark) navLogoMark.innerHTML = `<i data-lucide="${logoIcon}" width="22" height="22"></i>`;
+
+        const footerLogoMark = document.getElementById("footerLogoMark");
+        if (footerLogoMark) {
+          footerLogoMark.innerHTML = `<i data-lucide="${logoIcon}" width="22" height="22" style="color: var(--color-accent);"></i>`;
+        }
+
+        document.getElementById("navAcademyName").textContent = academy.shortName || academy.name || "";
+        document.getElementById("navAcademyTagline").textContent = academy.tagline || "";
+
+        // Hero Section
+        document.getElementById("heroBadge").textContent = academy.badge || academy.tagline || "";
+        document.getElementById("heroTitle").textContent = academy.heroTitle || academy.name || "";
+        document.getElementById("heroSubtitle").textContent = academy.heroSubtitle || academy.description || "";
+
+        const defaultWaUrl = buildWhatsappUrl(contact.whatsappDefaultMessage);
+        document.getElementById("heroWhatsappBtn").setAttribute("href", defaultWaUrl);
+        document.getElementById("navWhatsappBtn").setAttribute("href", defaultWaUrl);
+        document.getElementById("mobileWhatsappBtn").setAttribute("href", defaultWaUrl);
+        document.getElementById("floatingWhatsappBtn").setAttribute("href", defaultWaUrl);
+        document.getElementById("mobileBarWhatsappBtn").setAttribute("href", defaultWaUrl);
+
+        // أزرار الاتصال تعرض رقم الهاتف من الإعدادات
+        const callHref = `tel:${String(contact.phone || "").replace(/[^\d+]/g, "")}`;
+        ["navCallBtn", "mobileCallBtn"].forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.setAttribute("href", callHref);
+        });
+        ["navCallNumber", "mobileCallNumber"].forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = contact.phone || "";
+        });
+
+        // تعبئة قائمة المواد في نموذج الحجز من الإعدادات
+        const subjectSelect = document.getElementById("bookingSubject");
+        (Array.isArray(config.courses) ? config.courses : []).forEach((course) => {
+          const opt = document.createElement("option");
+          opt.textContent = course.title;
+          subjectSelect.appendChild(opt);
+        });
+
+        // البطاقة البصرية أو الفيديو التعريفي في Hero
+        const heroVisual = document.getElementById("heroVisualCard");
+        const media = academy.heroMedia || {};
+        const mediaContent = media.videoEmbedUrl
+          ? `<iframe src="${escapeHtml(media.videoEmbedUrl)}" title="${escapeHtml(media.title || "فيديو تعريفي")}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>`
+          : `<img id="heroMediaImg" src="${escapeHtml(media.imageUrl || "")}" alt="${escapeHtml(media.title || academy.name || "")}" />`;
+
+        heroVisual.innerHTML = `
+          <div class="hero-visual__media">
+            ${mediaContent}
+            ${
+              media.badge && !media.videoEmbedUrl
+                ? `<span class="hero-visual__chip"><i data-lucide="play-circle" width="14" height="14"></i>${escapeHtml(media.badge)}</span>`
+                : ""
+            }
+          </div>
+          <div class="hero-visual__footer">
+            <div>
+              <div class="hero-visual__title">${escapeHtml(media.title || "")}</div>
+              <div class="hero-visual__sub">${escapeHtml(media.subtitle || "")}</div>
+            </div>
+            ${
+              media.highlightStat
+                ? `<span class="hero-visual__stat">${escapeHtml(media.highlightStat)}</span>`
+                : ""
+            }
+          </div>
+        `;
+        attachImageFallback(document.getElementById("heroMediaImg"), academy.name || "الأكاديمية");
+
+        // بيانات التواصل والخريطة
+        const telHref = `tel:${String(contact.phone || "").replace(/[^\d+]/g, "")}`;
+        const mailHref = `mailto:${contact.email || ""}`;
+
+        const contactPhoneLink = document.getElementById("contactPhoneLink");
+        contactPhoneLink.textContent = contact.phone || "";
+        contactPhoneLink.setAttribute("href", telHref);
+
+        const contactEmailLink = document.getElementById("contactEmailLink");
+        contactEmailLink.textContent = contact.email || "";
+        contactEmailLink.setAttribute("href", mailHref);
+
+        document.getElementById("contactAddress").textContent = contact.address || "";
+        document.getElementById("contactHours").textContent = contact.workingHours || "";
+
+        const mapContainer = document.getElementById("mapContainer");
+        if (contact.mapEmbedUrl) {
+          mapContainer.innerHTML = `
+            <iframe
+              src="${escapeHtml(contact.mapEmbedUrl)}"
+              title="موقع ${escapeHtml(academy.name || "الأكاديمية")} على الخريطة"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          `;
+        } else {
+          mapContainer.innerHTML = `
+            <div class="map-fallback">
+              <p>أضف رابط تضمين خريطة Google Maps في ملف <code>config.js</code> لعرض الموقع الجغرافي هنا.</p>
+            </div>
+          `;
+        }
+
+        // الفوتر
+        document.getElementById("footerAcademyName").textContent = academy.name || "";
+        document.getElementById("footerDescription").textContent = academy.description || "";
+
+        const footerPhoneLink = document.getElementById("footerPhoneLink");
+        footerPhoneLink.textContent = contact.phone || "";
+        footerPhoneLink.setAttribute("href", telHref);
+
+        document.getElementById("footerHours").textContent = contact.workingHours || "";
+        document.getElementById("footerAddress").textContent = contact.address || "";
+
+        const year = new Date().getFullYear();
+        document.getElementById("footerCopyright").textContent =
+          `© ${year} ${academy.name || ""}. ${academy.copyrightText || "جميع الحقوق محفوظة"}.`;
+      }
+
+      // -----------------------------------------------------------------------
+      // 3. بناء الإحصائيات والدورات والمميزات وآراء المتدربين والأسئلة الشائعة
+      // -----------------------------------------------------------------------
+      function renderStats() {
+        const container = document.getElementById("statsGrid");
+        const stats = Array.isArray(config.stats) ? config.stats : [];
+
+        container.innerHTML = stats
+          .map((item) => {
+            const numericVal = Number(item.value) || 0;
+            const prefix = escapeHtml(item.prefix || "");
+            const suffix = escapeHtml(item.suffix || "");
+            return `
+              <div class="stat-card">
+                <span class="stat-card__icon">
+                  <i data-lucide="${escapeHtml(item.icon || "award")}" width="21" height="21"></i>
+                </span>
+                <div
+                  class="stat-card__value"
+                  data-target="${numericVal}"
+                  data-prefix="${prefix}"
+                  data-suffix="${suffix}"
+                >
+                  ${prefix}${numericVal}${suffix}
+                </div>
+                <div class="stat-card__label">${escapeHtml(item.label)}</div>
+              </div>
+            `;
+          })
+          .join("");
+      }
+
+      function renderCourses() {
+        const container = document.getElementById("coursesGrid");
+        const courses = Array.isArray(config.courses) ? config.courses : [];
+
+        container.innerHTML = courses
+          .map((course, idx) => {
+            const enrollMsg = `السلام عليكم، أرغب في الحجز والاستفسار عن تفاصيل ومواعيد مادة: "${course.title}" (${course.mode} - ${course.duration}).`;
+            const waHref = buildWhatsappUrl(enrollMsg);
+
+            return `
+              <article class="course-card reveal" style="transition-delay: ${Math.min(idx * 60, 300)}ms;">
+                <div class="course-card__media">
+                  <img
+                    src="${escapeHtml(course.image || "")}"
+                    alt="${escapeHtml(course.title)}"
+                    loading="lazy"
+                  />
+                </div>
+
+                <div class="course-card__body">
+                  <h3 class="course-card__title">${escapeHtml(course.title)}</h3>
+                  <p class="course-card__desc">${escapeHtml(course.description)}</p>
+                  <ul class="course-card__meta-rows">
+                    <li><span>الصف</span><b>${escapeHtml(course.level || "")}</b><i data-lucide="graduation-cap" width="15" height="15"></i></li>
+                    <li><span>النظام</span><b>${escapeHtml(course.mode || "")}</b><i data-lucide="monitor-play" width="15" height="15"></i></li>
+                    <li><span>المدة</span><b>${escapeHtml(course.duration || "")}</b><i data-lucide="clock" width="15" height="15"></i></li>
+                  </ul>
+                  ${
+                    course.price
+                      ? `<div class="course-card__price">
+                           <span class="course-card__price-now">${Number(course.price).toLocaleString("ar-EG")} جنيه</span>
+                           ${course.oldPrice ? `<span class="course-card__price-old">${Number(course.oldPrice).toLocaleString("ar-EG")} جنيه</span>` : ""}
+                           <span class="course-card__price-note">إمكانية التقسيط</span>
+                         </div>`
+                      : ""
+                  }
+
+                  <a
+                    href="${escapeHtml(waHref)}"
+                    class="btn btn--primary course-card__cta"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i data-lucide="message-square-plus" width="18" height="18"></i>
+                    <span>اشترك في المادة</span>
+                  </a>
+                </div>
+              </article>
+            `;
+          })
+          .join("");
+
+        container.querySelectorAll(".course-card__media img").forEach((imgEl) => {
+          attachImageFallback(imgEl, imgEl.alt || "مادة دراسية");
+        });
+      }
+
+      function renderFeatures() {
+        const container = document.getElementById("featuresGrid");
+        const features = Array.isArray(config.features) ? config.features : [];
+
+        container.innerHTML = features
+          .map(
+            (feat, idx) => `
+              <article class="feature-card reveal" style="transition-delay: ${Math.min(idx * 65, 260)}ms;">
+                <div class="feature-card__icon">
+                  <i data-lucide="${escapeHtml(feat.icon || "check-circle")}" width="24" height="24"></i>
+                </div>
+                <h3 class="feature-card__title">${escapeHtml(feat.title)}</h3>
+                <p class="feature-card__desc">${escapeHtml(feat.description)}</p>
+              </article>
+            `
+          )
+          .join("");
+      }
+
+      function getInitials(name) {
+        const parts = String(name || "").trim().split(/\s+/).filter(Boolean);
+        if (parts.length === 0) return "م";
+        if (parts.length === 1) return parts[0].charAt(0);
+        return parts[0].charAt(0) + parts[1].charAt(0);
+      }
+
+      function renderTestimonials() {
+        const container = document.getElementById("testimonialsGrid");
+        const testimonials = Array.isArray(config.testimonials) ? config.testimonials : [];
+
+        container.innerHTML = testimonials
+          .map((item, idx) => {
+            const starsCount = Math.max(1, Math.min(5, Number(item.rating) || 5));
+            const starsHtml = Array.from({ length: starsCount })
+              .map(() => `<i data-lucide="star" width="16" height="16" fill="currentColor"></i>`)
+              .join("");
+
+            return `
+              <article class="testimonial-card reveal" style="transition-delay: ${Math.min(idx * 70, 280)}ms;">
+                <div>
+                  <div class="testimonial-card__stars" aria-label="تقييم ${starsCount} من 5">
+                    ${starsHtml}
+                  </div>
+                  <p class="testimonial-card__quote">"${escapeHtml(item.quote)}"</p>
+                </div>
+
+                <div class="testimonial-card__author">
+                  <span class="testimonial-card__avatar" aria-hidden="true">${escapeHtml(getInitials(item.name))}</span>
+                  <div>
+                    <div class="testimonial-card__name">${escapeHtml(item.name)}</div>
+                    <div class="testimonial-card__track">${escapeHtml(item.track)}</div>
+                  </div>
+                </div>
+              </article>
+            `;
+          })
+          .join("");
+      }
+
+      function renderFaqAccordion() {
+        const container = document.getElementById("faqList");
+        const faqs = Array.isArray(config.faqs) ? config.faqs : [];
+
+        container.innerHTML = faqs
+          .map((faq, idx) => {
+            const isFirst = idx === 0;
+            const panelId = `faq-panel-${idx}`;
+            const triggerId = `faq-trigger-${idx}`;
+            return `
+              <div class="faq-item ${isFirst ? "is-open" : ""}">
+                <button
+                  type="button"
+                  class="faq-trigger"
+                  id="${triggerId}"
+                  aria-expanded="${isFirst ? "true" : "false"}"
+                  aria-controls="${panelId}"
+                >
+                  <span>${escapeHtml(faq.question)}</span>
+                  <span class="faq-trigger__icon" aria-hidden="true">
+                    <i data-lucide="chevron-down" width="18" height="18"></i>
+                  </span>
+                </button>
+                <div class="faq-panel" id="${panelId}" role="region" aria-labelledby="${triggerId}">
+                  <div class="faq-panel__inner">
+                    <div class="faq-panel__content">${escapeHtml(faq.answer)}</div>
+                  </div>
+                </div>
+              </div>
+            `;
+          })
+          .join("");
+
+        // منطق فتح وإغلاق الأسئلة الشائعة بسلاسة
+        container.addEventListener("click", (event) => {
+          const trigger = event.target.closest(".faq-trigger");
+          if (!trigger) return;
+
+          const currentItem = trigger.closest(".faq-item");
+          const wasOpen = currentItem.classList.contains("is-open");
+
+          container.querySelectorAll(".faq-item").forEach((item) => {
+            item.classList.remove("is-open");
+            const btn = item.querySelector(".faq-trigger");
+            if (btn) btn.setAttribute("aria-expanded", "false");
+          });
+
+          if (!wasOpen) {
+            currentItem.classList.add("is-open");
+            trigger.setAttribute("aria-expanded", "true");
+          }
+        });
+      }
+
+      // -----------------------------------------------------------------------
+      // 4. شريط التنقل المتجاوب وحركات التمرير (Intersection Observer)
+      // -----------------------------------------------------------------------
+      function setupNavigation() {
+        const navbar = document.getElementById("navbar");
+        const menuToggle = document.getElementById("menuToggle");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        window.addEventListener(
+          "scroll",
+          () => {
+            if (window.scrollY > 18) {
+              navbar.classList.add("is-scrolled");
+            } else {
+              navbar.classList.remove("is-scrolled");
+            }
+          },
+          { passive: true }
+        );
+
+        menuToggle.addEventListener("click", () => {
+          const isOpen = mobileMenu.classList.toggle("is-open");
+          menuToggle.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        mobileMenu.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => {
+            mobileMenu.classList.remove("is-open");
+            menuToggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      function setupScrollAnimations() {
+        const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        const revealElements = document.querySelectorAll(".reveal");
+
+        if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+          revealElements.forEach((el) => el.classList.add("is-visible"));
+          return;
+        }
+
+        const revealObserver = new IntersectionObserver(
+          (entries, observer) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
+        );
+
+        revealElements.forEach((el) => revealObserver.observe(el));
+
+        // تحريك أرقام الإحصائيات عند ظهور الشريط
+        const statsGrid = document.getElementById("statsGrid");
+        if (statsGrid) {
+          const statsObserver = new IntersectionObserver(
+            (entries, observer) => {
+              entries.forEach((entry) => {
+                if (!entry.isIntersecting) return;
+                observer.unobserve(entry.target);
+
+                statsGrid.querySelectorAll(".stat-card__value").forEach((el) => {
+                  const target = Number(el.dataset.target) || 0;
+                  const prefix = el.dataset.prefix || "";
+                  const suffix = el.dataset.suffix || "";
+                  const duration = 900;
+                  const startTime = performance.now();
+
+                  function tick(now) {
+                    const progress = Math.min((now - startTime) / duration, 1);
+                    const eased = 1 - Math.pow(1 - progress, 3);
+                    const current = Math.round(eased * target);
+                    el.textContent = `${prefix}${current}${suffix}`;
+                    if (progress < 1) {
+                      requestAnimationFrame(tick);
+                    }
+                  }
+
+                  requestAnimationFrame(tick);
+                });
+              });
+            },
+            { threshold: 0.25 }
+          );
+
+          statsObserver.observe(statsGrid);
+        }
+      }
+
+      // -----------------------------------------------------------------------
+      // نموذج الحجز السريع: يبني رسالة واتساب ببيانات الطالب
+      // -----------------------------------------------------------------------
+      function setupBookingForm() {
+        const form = document.getElementById("bookingForm");
+        if (!form) return;
+        form.addEventListener("submit", (event) => {
+          event.preventDefault();
+          const name = document.getElementById("bookingName").value.trim();
+          const track = document.getElementById("bookingTrack").value;
+          const subject = document.getElementById("bookingSubject").value;
+          const lines = ["السلام عليكم، أرغب في الحجز في منصة البكالوريا."];
+          if (name) lines.push(`الاسم: ${name}`);
+          if (track) lines.push(`الصف والمسار: ${track}`);
+          if (subject) lines.push(`المادة: ${subject}`);
+          window.open(buildWhatsappUrl(lines.join("\n")), "_blank", "noopener");
+        });
+      }
+
+      // -----------------------------------------------------------------------
+      // تمييز رابط القسم الحالي في القائمة أثناء التمرير
+      // -----------------------------------------------------------------------
+      function setupActiveNav() {
+        const links = document.querySelectorAll('.nav-links a[href^="#"]');
+        if (!links.length || !("IntersectionObserver" in window)) return;
+        const byId = {};
+        links.forEach((link) => { byId[link.getAttribute("href").slice(1)] = link; });
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting && byId[entry.target.id]) {
+                links.forEach((l) => l.classList.remove("is-active"));
+                byId[entry.target.id].classList.add("is-active");
+              }
+            });
+          },
+          { rootMargin: "-40% 0px -55% 0px" }
+        );
+        Object.keys(byId).forEach((id) => {
+          const section = document.getElementById(id);
+          if (section) observer.observe(section);
+        });
+      }
+
+      // -----------------------------------------------------------------------
+      // زر العودة للأعلى
+      // -----------------------------------------------------------------------
+      function setupBackToTop() {
+        const btn = document.getElementById("backToTop");
+        if (!btn) return;
+        window.addEventListener("scroll", () => {
+          btn.hidden = window.scrollY < 600;
+        }, { passive: true });
+        btn.addEventListener("click", () => {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      // -----------------------------------------------------------------------
+      // التشغيل عند اكتمال تحميل DOM
+      // -----------------------------------------------------------------------
+      document.addEventListener("DOMContentLoaded", () => {
+        if (devNumber) {
+          const bar = document.getElementById("demoBar");
+          bar.href = `https://wa.me/${devNumber}?text=${encodeURIComponent("عايز موقع زي قالب منصة البكالوريا")}`;
+          bar.hidden = false;
+          bar.style.display = "block";
+          document.querySelectorAll(".demo-data-note").forEach((n) => { n.hidden = false; });
+        }
+        applyThemeColors();
+        populateAcademyData();
+        renderStats();
+        renderCourses();
+        renderFeatures();
+        renderTestimonials();
+        renderFaqAccordion();
+        setupNavigation();
+        setupBookingForm();
+        setupActiveNav();
+        setupBackToTop();
+        refreshIcons();
+        setupScrollAnimations();
+      });
+    })();
+  </script>
+</body>
+</html>
