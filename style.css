@@ -2448,3 +2448,7 @@ h1, h2, h3,
   70%  { transform: translateY(16px); opacity: 0; }
   100% { transform: translateY(0); opacity: 0; }
 }
+
+/* رقم الاتصال في النافبار على سطر واحد دايمًا */
+.navbar__call { white-space: nowrap; flex-shrink: 0; }
+.navbar__call span { white-space: nowrap; }
