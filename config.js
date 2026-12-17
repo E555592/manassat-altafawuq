@@ -162,7 +162,43 @@ const CLIENT_CONFIG = {
     }
   ],
 
-  // 6. قسم مميزات الدراسة معنا (4 كروت)
+  // 6. قسم المدرسين (كروت على خلفية زرقاء) — أسماء وبيانات تجريبية للعرض
+  teachers: [
+    {
+      name: "أ. محمد الشريف",
+      subject: "الفيزياء",
+      experience: "خبرة 12 سنة",
+      students: "+4000 طالب",
+      rating: "4.9",
+      image: "images/teacher-physics.jpg"
+    },
+    {
+      name: "أ. سارة عبدالله",
+      subject: "الكيمياء",
+      experience: "خبرة 9 سنوات",
+      students: "+3200 طالب",
+      rating: "4.9",
+      image: "images/teacher-chemistry.jpg"
+    },
+    {
+      name: "أ. نورهان خالد",
+      subject: "الأحياء",
+      experience: "خبرة 8 سنوات",
+      students: "+2800 طالب",
+      rating: "4.8",
+      image: "images/teacher-biology.jpg"
+    },
+    {
+      name: "أ. أحمد سامي",
+      subject: "الرياضيات",
+      experience: "خبرة 11 سنة",
+      students: "+3600 طالب",
+      rating: "4.9",
+      image: "images/teacher-math.jpg"
+    }
+  ],
+
+  // 7. قسم مميزات الدراسة معنا (4 كروت)
   features: [
     {
       title: "شرح مبسط خطوة بخطوة",

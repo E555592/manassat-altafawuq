@@ -260,13 +260,13 @@ ul {
   display: none;
 }
 
-.nav-links {
+.nav-links as {
   display: none;
   align-items: center;
   gap: 1.6rem;
 }
 
-.nav-links a {
+.nav-links as a {
   font-size: 0.95rem;
   font-weight: 600;
   color: var(--color-text);
@@ -275,7 +275,7 @@ ul {
   transition: color var(--transition);
 }
 
-.nav-links a::after {
+.nav-links as a::after {
   content: "";
   position: absolute;
   bottom: -2px;
@@ -287,11 +287,11 @@ ul {
   transition: width var(--transition);
 }
 
-.nav-links a:hover {
+.nav-links as a:hover {
   color: var(--color-primary);
 }
 
-.nav-links a:hover::after {
+.nav-links as a:hover::after {
   width: 100%;
 }
 
@@ -1125,7 +1125,7 @@ ul {
     padding-block: 5.5rem;
   }
 
-  .nav-links {
+  .nav-links as {
     display: flex;
   }
 
@@ -1208,10 +1208,10 @@ section[id] {
 }
 
 /* تمييز رابط القسم الحالي */
-.nav-links a.is-active {
+.nav-links as a.is-active {
   color: var(--color-primary);
 }
-.nav-links a.is-active::after {
+.nav-links as a.is-active::after {
   transform: scaleX(1);
 }
 
@@ -1454,9 +1454,9 @@ button:focus-visible {
   border-radius: 14px;
 }
 .brand__name { color: var(--color-secondary); font-weight: 800; }
-.nav-links a { font-weight: 700; }
-.nav-links a:hover, .nav-links a.is-active { color: var(--color-primary); }
-.nav-links a::after { background-color: var(--color-accent); height: 3px; border-radius: 99px; }
+.nav-links as a { font-weight: 700; }
+.nav-links as a:hover, .nav-links as a.is-active { color: var(--color-primary); }
+.nav-links as a::after { background-color: var(--color-accent); height: 3px; border-radius: 99px; }
 .navbar__call { border-radius: 999px; }
 .navbar__call:hover { background-color: var(--color-accent); color: var(--color-secondary); border-color: var(--color-secondary); }
 
@@ -2060,3 +2060,391 @@ h1, h2, h3,
 }
 .hero__title { font-weight: 800; letter-spacing: 0; }
 .section-title { font-weight: 800; }
+
+/* ==========================================================================
+   18. لمسات انتقالات أشيك: هوفر الكروت والأيقونات والروابط
+   ========================================================================== */
+
+/* روابط النافبار: خط سفلي بينساب */
+.nav-links a { position: relative; }
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  bottom: -4px;
+  height: 3px;
+  width: 100%;
+  border-radius: 999px;
+  background-color: var(--color-accent);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform .35s cubic-bezier(.22,1,.36,1);
+}
+.nav-links a:hover::after,
+.nav-links a.is-active::after { transform: scaleX(1); }
+
+/* كروت المواد: رفع + حد نعناعي + ظل أزرق */
+.course-card {
+  transition: transform .4s cubic-bezier(.22,1,.36,1), box-shadow .4s ease, border-color .4s ease;
+}
+.course-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--color-accent);
+  box-shadow: 0 28px 50px -22px rgba(var(--color-primary-rgb), .45);
+}
+.course-card__price { transition: transform .35s cubic-bezier(.22,1,.36,1); }
+.course-card:hover .course-card__price { transform: scale(1.06); }
+
+/* كروت المميزات: الأيقونة تكبر وتلف شوية */
+.feature-card { transition: transform .4s cubic-bezier(.22,1,.36,1), box-shadow .4s ease; }
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 44px -20px rgba(var(--color-primary-rgb), .4);
+}
+.feature-card__icon { transition: transform .45s cubic-bezier(.34,1.56,.64,1); }
+.feature-card:hover .feature-card__icon { transform: scale(1.15) rotate(-8deg); }
+
+/* كروت آراء الطلاب: ميل خفيف وعلامة اقتباس تكبر */
+.testimonial-card { transition: transform .4s cubic-bezier(.22,1,.36,1), box-shadow .4s ease; }
+.testimonial-card:hover {
+  transform: translateY(-6px) rotate(-.6deg);
+  box-shadow: 0 24px 44px -20px rgba(var(--color-secondary-rgb), .35);
+}
+.testimonial-card__quote { transition: transform .4s cubic-bezier(.34,1.56,.64,1), color .3s ease; }
+.testimonial-card:hover .testimonial-card__quote { transform: scale(1.25) rotate(-6deg); }
+
+/* الإحصائيات: رفع عند الهوفر */
+.stat-card:hover { transform: translateY(-4px); }
+
+/* عناصر التواصل: الأيقونة تتملى أزرق */
+.contact-item__icon { transition: background-color .35s ease, color .35s ease, transform .35s cubic-bezier(.34,1.56,.64,1); }
+.contact-item:hover .contact-item__icon {
+  background-color: var(--color-primary);
+  color: #FFFFFF;
+  transform: scale(1.1) rotate(-6deg);
+}
+
+/* حقول الحجز: تركيز ناعم */
+.booking-form input,
+.booking-form select {
+  transition: border-color .3s ease, box-shadow .3s ease, transform .3s ease;
+}
+.booking-form input:focus,
+.booking-form select:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px rgba(var(--color-primary-rgb), .15);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+/* الأسئلة الشائعة: الأيقونة تلف */
+.faq-trigger__icon { transition: transform .4s cubic-bezier(.22,1,.36,1), background-color .3s ease, color .3s ease; }
+.faq-item.is-open .faq-trigger__icon { transform: rotate(45deg); }
+
+/* الأزرار: لمعة تعدي عند الهوفر */
+.btn { position: relative; overflow: hidden; }
+.btn::before {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: -80%;
+  width: 50%;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,.45), transparent);
+  transform: skewX(-20deg);
+  transition: inset-inline-start .6s ease;
+  pointer-events: none;
+}
+.btn:hover::before { inset-inline-start: 130%; }
+
+/* شارة الهيرو: نبضة خفيفة */
+@keyframes badge-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(var(--color-accent-rgb), .55); }
+  50%      { box-shadow: 0 0 0 8px rgba(var(--color-accent-rgb), 0); }
+}
+.hero__badge { animation: hero-rise .7s cubic-bezier(.22,1,.36,1) .05s both, badge-pulse 2.8s ease-in-out 1.2s infinite; }
+
+/* ==========================================================================
+   19. قسم المدرسين: لوحة زرقاء وكروت بيضاء
+   ========================================================================== */
+.teachers-panel {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--color-primary);
+  background-image:
+    linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px);
+  background-size: 44px 44px;
+  border-radius: 36px;
+  padding: clamp(2rem, 5vw, 3.5rem);
+}
+.teachers-panel::after {
+  content: "✦";
+  position: absolute;
+  top: 1.4rem;
+  inset-inline-end: 2rem;
+  color: var(--color-accent);
+  font-size: 1.6rem;
+  animation: sparkle-twinkle 2.6s ease-in-out infinite;
+}
+.teachers-panel .section-title { color: #FFFFFF; }
+.teachers-panel .section-subtitle { color: rgba(255,255,255,.85); }
+.teachers-panel .section-eyebrow {
+  background-color: var(--color-accent);
+  color: var(--color-secondary);
+}
+.teachers-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.4rem;
+  margin-top: 2.2rem;
+}
+@media (min-width: 640px) {
+  .teachers-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1024px) {
+  .teachers-grid { grid-template-columns: repeat(4, 1fr); }
+}
+.teacher-card {
+  background-color: #FFFFFF;
+  border-radius: 26px;
+  overflow: hidden;
+  transition: transform .4s cubic-bezier(.22,1,.36,1), box-shadow .4s ease;
+}
+.teacher-card:hover {
+  transform: translateY(-8px) rotate(-.5deg);
+  box-shadow: 0 28px 50px -20px rgba(var(--color-secondary-rgb), .55);
+}
+.teacher-card__media {
+  position: relative;
+  margin: .7rem .7rem 0;
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3.4;
+}
+.teacher-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .6s cubic-bezier(.22,1,.36,1);
+}
+.teacher-card:hover .teacher-card__media img { transform: scale(1.08); }
+.teacher-card__subject {
+  position: absolute;
+  bottom: .7rem;
+  inset-inline-start: .7rem;
+  background-color: var(--color-accent);
+  color: var(--color-secondary);
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: .85rem;
+  padding: .3rem .9rem;
+  border-radius: 999px;
+}
+.teacher-card__body { padding: 1.1rem 1.3rem 1.4rem; }
+.teacher-card__name {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--color-secondary);
+  margin-bottom: .7rem;
+}
+.teacher-card__meta {
+  list-style: none;
+  display: grid;
+  gap: .45rem;
+  margin-bottom: 1.1rem;
+  color: var(--color-text-muted);
+  font-size: .92rem;
+  font-weight: 600;
+}
+.teacher-card__meta li { display: flex; align-items: center; gap: .5rem; }
+.teacher-card__meta svg { color: var(--color-primary); flex-shrink: 0; }
+.teacher-card__cta { width: 100%; }
+.teachers-panel .demo-data-note { color: rgba(255,255,255,.75); margin-top: 1.6rem; }
+
+/* ==========================================================================
+   20. شريط إعلاني متحرك فوق الهيدر + تطوير الهيرو
+   ========================================================================== */
+
+/* --- الشريط الإعلاني --- */
+.topbar {
+  overflow: hidden;
+  background-color: var(--color-primary);
+  padding-block: .5rem;
+  direction: ltr;
+}
+.topbar__track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 22s linear infinite;
+}
+.topbar:hover .topbar__track { animation-play-state: paused; }
+.topbar__group {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  padding-inline-end: 1.4rem;
+  direction: rtl;
+}
+.topbar__item {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: .88rem;
+  color: #FFFFFF;
+  white-space: nowrap;
+}
+.topbar__star { color: var(--color-accent); font-size: .8rem; }
+
+/* --- تمييز كلمة في عنوان الهيرو بخط نعناعي مرسوم --- */
+.hero__highlight {
+  position: relative;
+  color: var(--color-accent);
+  white-space: nowrap;
+}
+.hero__highlight::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: .02em;
+  height: .14em;
+  border-radius: 999px;
+  background-color: var(--color-accent);
+  opacity: .45;
+  transform: scaleX(0);
+  transform-origin: right;
+  animation: highlight-draw .8s cubic-bezier(.22,1,.36,1) .9s forwards;
+}
+@keyframes highlight-draw { to { transform: scaleX(1); } }
+
+/* --- صف الثقة: صور متداخلة ونجوم --- */
+.hero__trust {
+  display: flex;
+  align-items: center;
+  gap: .9rem;
+  margin-top: 1.6rem;
+  animation: hero-rise .7s cubic-bezier(.22,1,.36,1) .64s both;
+}
+.hero__avatars { display: flex; }
+.hero__avatars img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #FFFFFF;
+  margin-inline-start: -12px;
+  transition: transform .35s cubic-bezier(.34,1.56,.64,1);
+}
+.hero__avatars img:first-child { margin-inline-start: 0; }
+.hero__avatars img:hover { transform: translateY(-5px) scale(1.08); }
+.hero__trust-text {
+  display: grid;
+  gap: .1rem;
+  color: rgba(255,255,255,.92);
+  font-size: .95rem;
+  font-weight: 600;
+}
+.hero__stars { color: #FFC531; letter-spacing: 2px; font-size: .95rem; }
+
+/* --- كروت عائمة حوالين صورة الهيرو --- */
+.hero-visual-wrap { position: relative; }
+.hero-visual-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 8% -4% -4% 8%;
+  background: radial-gradient(circle at 60% 40%, rgba(var(--color-accent-rgb), .5), transparent 65%);
+  filter: blur(30px);
+  z-index: 0;
+  animation: glow-breathe 5s ease-in-out infinite;
+}
+@keyframes glow-breathe {
+  0%, 100% { opacity: .65; transform: scale(1); }
+  50%      { opacity: 1; transform: scale(1.06); }
+}
+.hero-visual { position: relative; z-index: 1; }
+.hero-float-card {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  background-color: #FFFFFF;
+  border-radius: 18px;
+  padding: .65rem 1rem;
+  box-shadow: 0 20px 40px -16px rgba(var(--color-secondary-rgb), .5);
+}
+.hero-float-card__icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  background-color: rgba(var(--color-primary-rgb), .12);
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+.hero-float-card__icon--mint {
+  background-color: rgba(var(--color-accent-rgb), .25);
+  color: #0a7a45;
+}
+.hero-float-card__text { display: grid; line-height: 1.25; }
+.hero-float-card__text b {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  color: var(--color-secondary);
+  font-size: 1rem;
+}
+.hero-float-card__text small { color: var(--color-text-muted); font-size: .78rem; font-weight: 600; }
+.hero-float-card--students {
+  top: 6%;
+  inset-inline-start: -1.2rem;
+  animation: float-y 4.5s ease-in-out infinite;
+}
+.hero-float-card--rating {
+  bottom: 7%;
+  inset-inline-end: -1.2rem;
+  animation: float-y 5.2s ease-in-out .8s infinite;
+}
+@keyframes float-y {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-11px); }
+}
+@media (max-width: 640px) {
+  .hero-float-card--students { inset-inline-start: .4rem; }
+  .hero-float-card--rating { inset-inline-end: .4rem; }
+  .hero-float-card { padding: .5rem .8rem; }
+  .hero-float-card__text small { display: none; }
+}
+
+/* --- مؤشر التمرير أسفل الهيرو --- */
+.hero__scroll {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  margin-top: 2.4rem;
+}
+.hero__scroll-dot {
+  width: 26px;
+  height: 42px;
+  border: 2px solid rgba(255,255,255,.65);
+  border-radius: 999px;
+  position: relative;
+}
+.hero__scroll-dot::after {
+  content: "";
+  position: absolute;
+  top: 7px;
+  inset-inline-start: 50%;
+  width: 6px;
+  height: 6px;
+  margin-inline-start: -3px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  animation: scroll-dot 1.8s ease-in-out infinite;
+}
+@keyframes scroll-dot {
+  0%   { transform: translateY(0); opacity: 1; }
+  70%  { transform: translateY(16px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 0; }
+}

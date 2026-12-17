@@ -41,6 +41,14 @@
      style="text-align:center;padding:10px 16px;background:#0B1526;color:#3EE089;font-weight:800;">
     نسخة تجريبية ببيانات للعرض فقط. عايز موقع زي ده؟ كلمني واتساب
   </a>
+  <!-- شريط إعلاني متحرك فوق الهيدر -->
+  <div class="topbar" aria-hidden="true">
+    <div class="topbar__track">
+      <div class="topbar__group"><span class="topbar__item">التسجيل مفتوح للترم الجديد</span><span class="topbar__star" aria-hidden="true">✦</span><span class="topbar__item">أماكن محدودة في كل مجموعة</span><span class="topbar__star" aria-hidden="true">✦</span><span class="topbar__item">حصص مسجلة طوال الترم</span><span class="topbar__star" aria-hidden="true">✦</span><span class="topbar__item">إمكانية التقسيط على دفعتين</span><span class="topbar__star" aria-hidden="true">✦</span><span class="topbar__item">متابعة مستمرة وتقارير لولي الأمر</span><span class="topbar__star" aria-hidden="true">✦</span><span class="topbar__item">احجز مكانك الآن</span><span class="topbar__star" aria-hidden="true">✦</span></div>
+      <div class="topbar__group"><span class="topbar__item">التسجيل مفتوح للترم الجديد</span><span class="topbar__star" aria-hidden="true">✦</span><span class="topbar__item">أماكن محدودة في كل مجموعة</span><span class="topbar__star" aria-hidden="true">✦</span><span class="topbar__item">حصص مسجلة طوال الترم</span><span class="topbar__star" aria-hidden="true">✦</span><span class="topbar__item">إمكانية التقسيط على دفعتين</span><span class="topbar__star" aria-hidden="true">✦</span><span class="topbar__item">متابعة مستمرة وتقارير لولي الأمر</span><span class="topbar__star" aria-hidden="true">✦</span><span class="topbar__item">احجز مكانك الآن</span><span class="topbar__star" aria-hidden="true">✦</span></div>
+    </div>
+  </div>
+
   <!-- =======================================================================
        الشريط العلوي الثابت (Sticky Navbar)
        ======================================================================= -->
@@ -59,6 +67,7 @@
       <nav class="nav-links" aria-label="التنقل الرئيسي">
         <a href="#hero">الرئيسية</a>
         <a href="#courses">المواد</a>
+        <a href="#teachers">المدرسون</a>
         <a href="#features">مميزاتنا</a>
         <a href="#testimonials">آراء الطلاب</a>
         <a href="#faq">الأسئلة الشائعة</a>
@@ -97,6 +106,7 @@
       <ul class="mobile-menu__links">
         <li><a href="#hero">الرئيسية</a></li>
         <li><a href="#courses">المواد الدراسية</a></li>
+        <li><a href="#teachers">المدرسون</a></li>
         <li><a href="#features">مميزاتنا</a></li>
         <li><a href="#testimonials">آراء الطلاب</a></li>
         <li><a href="#faq">الأسئلة الشائعة</a></li>
@@ -155,11 +165,36 @@
               <span>#شرح_مبسط</span>
               <span>#متابعة_مستمرة</span>
             </div>
+            <div class="hero__trust">
+              <div class="hero__avatars" aria-hidden="true">
+                <img src="images/teacher-physics.jpg" alt="" loading="lazy" />
+                <img src="images/teacher-chemistry.jpg" alt="" loading="lazy" />
+                <img src="images/teacher-biology.jpg" alt="" loading="lazy" />
+                <img src="images/teacher-math.jpg" alt="" loading="lazy" />
+              </div>
+              <div class="hero__trust-text">
+                <span class="hero__stars" aria-hidden="true">★★★★★</span>
+                <span>انضم لأكثر من <b>+2500 طالب</b> بيذاكروا معنا</span>
+              </div>
+            </div>
           </div>
 
           <!-- البطاقة البصرية / المساحة التعريفية -->
-          <div class="hero-visual reveal" id="heroVisualCard"></div>
+          <div class="hero-visual-wrap">
+            <div class="hero-visual reveal" id="heroVisualCard"></div>
+            <div class="hero-float-card hero-float-card--students" aria-hidden="true">
+              <span class="hero-float-card__icon"><i data-lucide="users" width="20" height="20"></i></span>
+              <span class="hero-float-card__text"><b>+2500 طالب</b><small>بيذاكروا معنا الآن</small></span>
+            </div>
+            <div class="hero-float-card hero-float-card--rating" aria-hidden="true">
+              <span class="hero-float-card__icon hero-float-card__icon--mint"><i data-lucide="star" width="20" height="20"></i></span>
+              <span class="hero-float-card__text"><b>تقييم 4.9</b><small>من طلابنا وأولياء الأمور</small></span>
+            </div>
+          </div>
         </div>
+        <a href="#courses" class="hero__scroll" aria-label="اكتشف المواد">
+          <span class="hero__scroll-dot"></span>
+        </a>
       </div>
     </section>
 
@@ -201,8 +236,35 @@
       </div>
     </section>
 
+
     <!-- =====================================================================
-         4. قسم مميزات الدراسة والتدريب معنا (4 كروت)
+         4. قسم المدرسين (Teachers) — كروت على خلفية زرقاء
+         ===================================================================== -->
+    <section class="section teachers-section" id="teachers">
+      <div class="container">
+        <div class="teachers-panel">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">
+              <i data-lucide="users" width="15" height="15"></i>
+              <span>نخبة المدرسين</span>
+            </span>
+            <h2 class="section-title">اتعلم على إيد خبراء في موادهم</h2>
+            <p class="section-subtitle">
+              مدرسون متخصصون في مناهج البكالوريا، بخبرة سنوات في الشرح والتدريب على نظام الامتحان.
+            </p>
+          </div>
+
+          <div class="teachers-grid" id="teachersGrid"></div>
+          <p class="demo-data-note" hidden>
+            <i data-lucide="info" width="14" height="14"></i>
+            <span>نموذج تجريبي: أسماء المدرسين وصورهم وبياناتهم للعرض فقط</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. قسم مميزات الدراسة والتدريب معنا (4 كروت)
          ===================================================================== -->
     <section class="section section--surface" id="features">
       <div class="container">
@@ -596,7 +658,12 @@
 
         // Hero Section
         document.getElementById("heroBadge").textContent = academy.badge || academy.tagline || "";
-        document.getElementById("heroTitle").textContent = academy.heroTitle || academy.name || "";
+        const heroTitleEl = document.getElementById("heroTitle");
+        const heroTitleText = academy.heroTitle || academy.name || "";
+        heroTitleEl.innerHTML = escapeHtml(heroTitleText).replace(
+          "البكالوريا",
+          '<span class="hero__highlight">البكالوريا</span>'
+        );
         document.getElementById("heroSubtitle").textContent = academy.heroSubtitle || academy.description || "";
 
         const defaultWaUrl = buildWhatsappUrl(contact.whatsappDefaultMessage);
@@ -791,6 +858,42 @@
 
         container.querySelectorAll(".course-card__media img").forEach((imgEl) => {
           attachImageFallback(imgEl, imgEl.alt || "مادة دراسية");
+        });
+      }
+
+      function renderTeachers() {
+        const container = document.getElementById("teachersGrid");
+        if (!container) return;
+        const teachers = Array.isArray(config.teachers) ? config.teachers : [];
+
+        container.innerHTML = teachers
+          .map((teacher, idx) => {
+            const msg = `السلام عليكم، أرغب في الحجز مع ${teacher.name} في مادة ${teacher.subject}.`;
+            const waHref = buildWhatsappUrl(msg);
+            return `
+              <article class="teacher-card reveal" style="transition-delay: ${Math.min(idx * 80, 320)}ms;">
+                <div class="teacher-card__media">
+                  <img src="${escapeHtml(teacher.image || "")}" alt="${escapeHtml(teacher.name)}" loading="lazy" />
+                  <span class="teacher-card__subject">${escapeHtml(teacher.subject)}</span>
+                </div>
+                <div class="teacher-card__body">
+                  <h3 class="teacher-card__name">${escapeHtml(teacher.name)}</h3>
+                  <ul class="teacher-card__meta">
+                    <li><i data-lucide="briefcase" width="15" height="15"></i><span>${escapeHtml(teacher.experience || "")}</span></li>
+                    <li><i data-lucide="users" width="15" height="15"></i><span>${escapeHtml(teacher.students || "")}</span></li>
+                    <li><i data-lucide="star" width="15" height="15"></i><span>تقييم ${escapeHtml(teacher.rating || "")}</span></li>
+                  </ul>
+                  <a href="${escapeHtml(waHref)}" class="btn btn--primary teacher-card__cta" target="_blank" rel="noopener noreferrer">
+                    <span>احجز مع المدرس</span>
+                  </a>
+                </div>
+              </article>
+            `;
+          })
+          .join("");
+
+        container.querySelectorAll(".teacher-card__media img").forEach((imgEl) => {
+          attachImageFallback(imgEl, imgEl.alt || "مدرس");
         });
       }
 
@@ -1073,6 +1176,7 @@
         populateAcademyData();
         renderStats();
         renderCourses();
+        renderTeachers();
         renderFeatures();
         renderTestimonials();
         renderFaqAccordion();
