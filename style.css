@@ -2452,3 +2452,41 @@ h1, h2, h3,
 /* رقم الاتصال في النافبار على سطر واحد دايمًا */
 .navbar__call { white-space: nowrap; flex-shrink: 0; }
 .navbar__call span { white-space: nowrap; }
+
+/* ==========================================================================
+   21. ضبط الهيرو على الموبايل: حلقة أصغر، عنوان متوازن، أزرار بعرض كامل
+   ========================================================================== */
+@media (max-width: 640px) {
+  .hero .container::before {
+    width: 210px;
+    height: 210px;
+    border-width: 32px;
+    top: -140px;
+    inset-inline-start: -70px;
+    opacity: .95;
+  }
+  .hero .container::after { font-size: 1.3rem; top: 1rem; }
+  .hero__content { position: relative; z-index: 1; }
+  .hero__badge { font-size: .85rem; padding: .45rem 1rem; }
+  .hero__title { font-size: 1.85rem; line-height: 1.35; }
+  .hero__subtitle { font-size: 1rem; line-height: 1.85; }
+  .hero__actions { flex-direction: column; }
+  .hero__actions .btn { width: 100%; justify-content: center; }
+  .hero__chips span { font-size: .82rem; padding: .4rem .85rem; }
+  .hero__trust { flex-wrap: wrap; }
+  .mobile-action-bar__call,
+  .mobile-action-bar__whatsapp { white-space: nowrap; }
+  .mobile-action-bar__number { white-space: nowrap; font-size: .92rem; }
+}
+@media (max-width: 360px) {
+  .hero__title { font-size: 1.65rem; }
+  .mobile-action-bar__number { font-size: .85rem; }
+}
+
+/* منع أي عنصر في الهيرو من تجاوز عرض الشاشة على الموبايل */
+.hero__grid > * { min-width: 0; }
+@media (max-width: 640px) {
+  .hero { padding-inline: .75rem; }
+  .hero .container { padding: 2.4rem 1.25rem; border-radius: 28px; }
+  .hero__badge { white-space: normal; text-align: center; }
+}
